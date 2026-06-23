@@ -1,0 +1,4 @@
+pybind11>=2.10.0
+setuptools>=61.0.0
+wheel>=0.38.0
+cmake>=3.14.0 
